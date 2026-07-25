@@ -1,0 +1,32 @@
+{
+  "files": {
+    "main.css": "/Marvel_API_practice/static/css/main.646ac197.css",
+    "main.js": "/Marvel_API_practice/static/js/main.9d49167a.js",
+    "static/js/825.8770731d.chunk.js": "/Marvel_API_practice/static/js/825.8770731d.chunk.js",
+    "static/css/952.814e053b.chunk.css": "/Marvel_API_practice/static/css/952.814e053b.chunk.css",
+    "static/js/952.65689325.chunk.js": "/Marvel_API_practice/static/js/952.65689325.chunk.js",
+    "static/css/349.f4e55a7a.chunk.css": "/Marvel_API_practice/static/css/349.f4e55a7a.chunk.css",
+    "static/js/349.1e44b46f.chunk.js": "/Marvel_API_practice/static/js/349.1e44b46f.chunk.js",
+    "static/css/529.724f6d17.chunk.css": "/Marvel_API_practice/static/css/529.724f6d17.chunk.css",
+    "static/js/529.7e9d0972.chunk.js": "/Marvel_API_practice/static/js/529.7e9d0972.chunk.js",
+    "static/media/vision.png": "/Marvel_API_practice/static/media/vision.067d4ae1936d64a577ce.png",
+    "static/media/mjolnir.png": "/Marvel_API_practice/static/media/mjolnir.61f31e1809f12183a524.png",
+    "static/media/Avengers.png": "/Marvel_API_practice/static/media/Avengers.4065c8f9c94e3d8b039a.png",
+    "static/media/error.gif": "/Marvel_API_practice/static/media/error.42292aa12b6bc303ce99.gif",
+    "static/media/Avengers_logo.png": "/Marvel_API_practice/static/media/Avengers_logo.9eaf219344d83362e830.png",
+    "index.html": "/Marvel_API_practice/index.html",
+    "main.646ac197.css.map": "/Marvel_API_practice/static/css/main.646ac197.css.map",
+    "main.9d49167a.js.map": "/Marvel_API_practice/static/js/main.9d49167a.js.map",
+    "825.8770731d.chunk.js.map": "/Marvel_API_practice/static/js/825.8770731d.chunk.js.map",
+    "952.814e053b.chunk.css.map": "/Marvel_API_practice/static/css/952.814e053b.chunk.css.map",
+    "952.65689325.chunk.js.map": "/Marvel_API_practice/static/js/952.65689325.chunk.js.map",
+    "349.f4e55a7a.chunk.css.map": "/Marvel_API_practice/static/css/349.f4e55a7a.chunk.css.map",
+    "349.1e44b46f.chunk.js.map": "/Marvel_API_practice/static/js/349.1e44b46f.chunk.js.map",
+    "529.724f6d17.chunk.css.map": "/Marvel_API_practice/static/css/529.724f6d17.chunk.css.map",
+    "529.7e9d0972.chunk.js.map": "/Marvel_API_practice/static/js/529.7e9d0972.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.646ac197.css",
+    "static/js/main.9d49167a.js"
+  ]
+}
