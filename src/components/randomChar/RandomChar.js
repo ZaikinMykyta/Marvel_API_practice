@@ -10,69 +10,17 @@ const RandomChar = () => {
     const [char, setChar] = useState({});
     const {loading, error, getCharacter, clearError} = useMarvelService();
 
-    // state = {
-    //     char: {},
-    //     loading: true,
-    //     error: false
-    // }
-
-    // const marvelService = new MarvelService();
-
     useEffect(() => {
         updateChar();
-
-        // const timerId = setInterval(updateChar, 15000);
-
-        // return () => {
-        //     clearInterval(timerId);
-        // }
     }, []);
-
-    // componentDidMount() {
-    //     this.updateChar();
-    //     // this.timerId = setInterval(this.updateChar, 15000);
-    // }
-
-    // componentWillUnmount() {
-    //     clearInterval(this.timerId);
-    // }
 
     const onCharLoaded = (char) => {
         setChar(char);
-        // setLoading(false);
-        // setError(false);
-
-        // this.setState({
-        //     char, 
-        //     loading: false,
-        //     error: false
-        // })
     }
-
-    // const onCharLoading = () => {
-    //     setLoading(true);
-    //     setError(false);
-
-    //     // this.setState({
-    //     //     loading: true,
-    //     //     error: false
-    //     // })
-    // }
-
-    // const onError = () => {
-    //     setLoading(false);
-    //     setError(true);
-
-    //     // this.setState({
-    //     //     loading: false,
-    //     //     error: true
-    //     // })
-    // }
 
     const updateChar = () => {
         clearError();
         const id = Math.floor(Math.random() * (20 - 1) + 1);
-        // onCharLoading();
         getCharacter(id)
             .then(onCharLoaded)
     }

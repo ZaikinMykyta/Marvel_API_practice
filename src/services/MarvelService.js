@@ -4,21 +4,9 @@ const useMarvelService = () => {
 
     const {loading, request, error, clearError} = useHttp();
 
-    const _apiBase = 'https://marvel-server-zeta.vercel.app/';
-    // ЗДЕСЬ БУДЕТ ВАШ КЛЮЧ, ЭТОТ КЛЮЧ МОЖЕТ НЕ РАБОТАТЬ
-    const _apiKey = 'apikey=d4eecb0c66dedbfae4eab45d312fc1df';
+    const _apiBase = process.env.REACT_APP_API_BASE;
+    const _apiKey = `apikey=${process.env.REACT_APP_API_KEY}`;
     const _baseOffset = 0;
-
-    // getResource = async (url) => {
-    //     let res = await fetch(url);
-    
-    //     if (!res.ok) {
-    //         throw new Error(`Could not fetch ${url}, status: ${res.status}`);
-    //     }
-    
-    //     return await res.json();
-    // }
-
 
 
     const getAllCharacters = async (offset = _baseOffset) => {
@@ -34,13 +22,11 @@ const useMarvelService = () => {
     const getComics = async (offset = _baseOffset) => {
         const res = await request(`${_apiBase}comics?limit=8&offset=${offset}&${_apiKey}`);
         return res.data.results.map(_transformComic);
-        // return res.data.results;
     }
 
     const getComic = async (id) => {
         const res = await request(`${_apiBase}comics/${id}?${_apiKey}`);
         return _transformComic(res.data.results[0]);
-        // return console.log(res.data.results[0]);
     }
 
     const _transformCharacter = (char) => {

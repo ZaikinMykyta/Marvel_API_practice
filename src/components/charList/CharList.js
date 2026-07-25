@@ -9,8 +9,6 @@ import './charList.scss';
 const CharList = (props) => {
 
     const [charList, setCharList] = useState([]);
-    // const [loading, setLoading] = useState(true);
-    // const [error, setError] = useState(false);
     const [newItemLoading, setnewItemLoading] = useState(false);
     const [offset, setOffset] = useState(0);
     const [charEnded, setCharEnded] = useState(false);
@@ -23,17 +21,10 @@ const CharList = (props) => {
     }, []);
 
     const onRequest = (offset, initial) => {
-        // onCharListLoading();
-        // setnewItemLoading(true);
-
         initial ? setnewItemLoading(false) : setnewItemLoading(true);
         getAllCharacters(offset)
             .then(onCharListLoaded)
     }
-
-    // const onCharListLoading = () => {
-    //     setnewItemLoading(true);
-    // }
 
     const onCharListLoaded = (newCharList) => {
         let ended = false;
@@ -42,16 +33,10 @@ const CharList = (props) => {
         }
 
         setCharList((charList) => [...charList, ...newCharList])
-        // setLoading((loading) => false);
         setnewItemLoading((newItemLoading) => false);
         setOffset((offset) => offset + 9)
         setCharEnded(charEnded => ended);
     }
-
-    // const onError = () => {
-    //     setError(true);
-    //     setLoading(false);
-    // }
 
     const itemRefs = useRef([]);
 
@@ -102,14 +87,12 @@ const CharList = (props) => {
 
     const errorMessage = error ? <ErrorMessage/> : null;
     const spinner = loading && !newItemLoading ? <Spinner/> : null;
-    // const content = !(loading || error) ? items : null;
 
     return (
         <div className="char__list">
             {errorMessage}
             {spinner}
             {items}
-            {/* {content} */}
             <button 
                 className="button button__main button__long"
                 disabled={newItemLoading}
